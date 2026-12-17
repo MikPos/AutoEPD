@@ -78,9 +78,9 @@ class ExD(ap.Instance):
 
 class ExE(ap.Instance):
 	def __init__(self):
-		exercise_e_start_1 = mod.Graph.fromSMILES("CC(O)[CH2-]", "e start 1")
+		exercise_e_start_1 = mod.Graph.fromSMILES("CC(=O)[CH2-]", "e start 1")
 		exercise_e_start_2 = mod.Graph.fromSMILES("O=CC", "e start 2")
-		exercise_e_end = mod.Graph.fromSMILES("CC(O)CC([O-])C", "e end")
+		exercise_e_end = mod.Graph.fromSMILES("CC(=O)CC([O-])C", "e end")
 		e_start_1 = ap.termFromGraph(exercise_e_start_1)
 		e_start_2 = ap.termFromGraph(exercise_e_start_2)
 		e_end = ap.termFromGraph(exercise_e_end)
